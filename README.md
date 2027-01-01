@@ -12,6 +12,7 @@ keeping the released Korean variable names and adding a survey-year column (`연
     export INCHEON_SURVEY=/path/to/merged.parquet
     OUTDIR=results python code/analysis.py
     OUTDIR=results python code/gaps.py
+    OUTDIR=results python code/gap_contrasts.py code/gaps.py results
     OUTDIR=results FIGDIR=figures python code/figures.py
 
 Random seeds are fixed in the code.
